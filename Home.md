@@ -67,6 +67,6 @@ The first argument, <code>"body"</code>, tells the function where to draw the ch
 
 The second argument, `mockData.csv`, is a path to the raw data, saved here as a comma delimited file.
 
-The third argument is a JavaScript object that sets a number of options for the chart. All of the possible configuration options are described [here](https://github.com/RhoInc/PopulationExplorer/wiki/technical-details). The config object in this example sets some basic options like what dataset fields should be used and how the linked table should be configured.
+The third argument is a JavaScript object that sets a number of options for the chart. All of the possible configuration options are described [here](https://github.com/RhoInc/PopulationExplorer/wiki/technical-documentation). The config object in this example sets some basic options like what dataset fields should be used and how the linked table should be configured.
 
 Full details for the sample chart are available [here](http://bl.ocks.org/jwildfire/raw/82b1fbf001c50c4edde4/).
