@@ -1,5 +1,5 @@
 #Overview
-The Population Explorer is a simple javascript library that facilitates real-time exploration of data sets using a simple user interface. The tool was designed to empower researchers to explore their medical research data in real time. A simple example of the tool is shown below; a live, interactive version can be found [here](http://bl.ocks.org/jwildfire/raw/82b1fbf001c50c4edde4/). 
+The Population Explorer is a simple javascript library that facilitates the real-time exploration of data sets using a simple user interface. The tool was designed to empower researchers to explore their medical research data in real time. A simple example of the tool is shown below; a live, interactive version can be found [here](http://bl.ocks.org/jwildfire/raw/82b1fbf001c50c4edde4/). 
 
 [![Example](https://github.com/RhoInc/PopulationExplorer/wiki/img/example.png)](http://bl.ocks.org/jwildfire/raw/82b1fbf001c50c4edde4/)
 
@@ -63,7 +63,7 @@ Each instance of the population explorer is created with a call to `popExplore.i
     })
 ```
     
-The first argument, <code>"body"</code>, tells the function where to draw the chart. This is a simple CSS selector, so it may reference a DOM element name (like in this example) or target and id or class attribute, like <code>".chart-wrapper"</code>.
+The first argument, <code>"body"</code>, tells the function where to draw the chart. This is a simple CSS selector, so it may reference a DOM element name (like in this example) or target an id or class attribute, like <code>".chart-wrapper"</code>.
 
 The second argument, `mockData.csv`, is a path to the raw data, saved here as a comma delimited file.
 
