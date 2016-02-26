@@ -1,5 +1,5 @@
 #Overview
-The Population Explorer is a simple javascript library that facilitates real-time exploration of data sets using a simple user interface. The tool was designed to empower researchers to explore their medical research data in real time. A simple example of the tool is shown below, and can be found [here](http://bl.ocks.org/jwildfire/82b1fbf001c50c4edde4). 
+The Population Explorer is a simple javascript library that facilitates real-time exploration of data sets using a simple user interface. The tool was designed to empower researchers to explore their medical research data in real time. A simple example of the tool is shown below, and can be found [here](http://bl.ocks.org/jwildfire/raw/82b1fbf001c50c4edde4/). 
 
 ![Example](https://github.com/RhoInc/PopulationExplorer/wiki/example.png)
 
