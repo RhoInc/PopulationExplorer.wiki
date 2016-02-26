@@ -34,12 +34,19 @@ The code block below shows the call to the function that generated [this example
 
 This code defines 3 controls in the denominator setting, which populates the "Subpopulation" section, and 1 control in the numerator, which populates the "Participant Characteristics" section. Additional configuration for the simple visualization and linked table are also given. Details regarding all parameters that can be specified in the `settings` object are outlined below:
 
+# popExplorer.init(dataElement, raw, settings)
+`function`
 
-# settings
+Renders a population explorer using the following parameters: 
+
+- `dataElement` - a standard css selector suitable for [d3.select()](https://github.com/mbostock/d3/wiki/Selections#d3_selects).
+- `raw` a json object matching the formatting standards described in [d3.csv()](https://github.com/mbostock/d3/wiki/CSV)
+- `settings` a json object specifying the parameters for the population explorer. Described in detail below. 
+
+# Settings
 `object`
 
-an object whose properties describe the populationExplorer in its entirety.
-
+An object whose properties describe the populationExplorer in its entirety.
 
 ## settings.numerator
 `array` of `object`
@@ -54,7 +61,7 @@ The column from the dataset to be used to create the control.
 ### settings.numerator[].head
 `string`
 
-the label to be used for the control
+The label to be used for the control.
 
 ### settings.numerator[].type
 `string`
@@ -72,7 +79,7 @@ An array of strings matching the names of variables from the dataset that should
 ### settings.numerator[].labels
 `array` of `character`
 
-An array of strings to be used as labels for the checkboxes; the order of labels must match the order of their corresponding variables in `names`
+An array of strings to be used as labels for the checkboxes; the order of labels must match the order of their corresponding variables in `names`.
 
 ### settings.numerator[].positive
 `array` of `character`
@@ -82,7 +89,7 @@ An array that determines how the checklist variables are recognized as positive;
 ## settings.denominator
 `array` of `object`
 
-An array of objects selecting columns from the raw data to be included in the "Subpopulation" section. Each selected column is rendered as a set of custom controls, based on the object's settings. Object settings are the same as those described for `settings.numerator`
+An array of objects selecting columns from the raw data to be included in the "Subpopulation" section. Each selected column is rendered as a set of custom controls, based on the object's settings. Object settings are the same as those described for `settings.numerator`.
 
 ##settings.viz
 `boolean`
