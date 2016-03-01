@@ -27,7 +27,7 @@ require(["populationExplorer"], function(populationExplorer) {
 });
 
 ```
-As shown above, the tool requires several common javascript libraries.: 
+As shown above, the tool requires several common JavaScript libraries.: 
 - d3 (v3+)
 - jquery (tested with v1.9.1)
 - jquery-ui (tested with v1.9.2)
