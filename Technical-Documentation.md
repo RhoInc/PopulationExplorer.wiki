@@ -74,7 +74,7 @@ Determines the type of control to be rendered. options are:
 ### settings.numerator[].names
 `array` of `character`
 
-An array of strings matching the names of variables from the dataset that should be grouped in the checklist
+An array of strings matching the names of variables from the dataset that should be grouped in the checklist.
 
 ### settings.numerator[].labels
 `array` of `character`
@@ -101,7 +101,7 @@ A true/false value to determine whether the grid displaying the current selectio
 ##settings.participantTable
 `object`
 
-an object containing settings for how to display the optional Selected Participants table. If this is not specified, or set to `null` no table will be displayed. 
+An object containing settings for how to display the optional Selected Participants table; if this is not specified, or set to `null` no table will be displayed. 
 
 **default:** `null`
 
@@ -127,6 +127,6 @@ First record to show in the table.
 ###settings.participantTable.paginate
 `boolean`
 
-A true/false value that determines whether the Selected Participants table should allow pagination,	
+A true/false value that determines whether the Selected Participants table should allow pagination.	
 
 **default:** `true`
