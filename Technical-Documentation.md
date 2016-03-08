@@ -26,7 +26,7 @@ The code block below shows the call to the function that generated [this example
         }
     };
     
-    d3.csv(dataPath, function(error,raw) {
+    d3.csv(dataPath, function(error, raw) {
         popExplore.init(dataElement, raw, settings);
     });
 );
@@ -54,7 +54,7 @@ An object whose properties describe the populationExplorer in its entirety.
 An array of objects selecting columns from the raw data to be included in the "Participant Characteristics" section. Each selected column is rendered as a set of custom controls, based on the object's settings. 
 
 ### settings.numerator[].name
-`character`
+`string`
 
 The column from the dataset to be used to create the control.
 
@@ -72,17 +72,23 @@ Determines the type of control to be rendered. options are:
  - `checklist` for grouping a number of distinct variables together into a set of checkboxes. If this type is used, `names`, `labels` and `positive` must be set, otherwise they are not used. 
 
 ### settings.numerator[].names
-`array` of `character`
+`array` of `string`
+
+**only applicable if `settings.numerator[].type` is equal to `'checklist'`**
 
 An array of strings matching the names of variables from the dataset that should be grouped in the checklist.
 
 ### settings.numerator[].labels
-`array` of `character`
+`array` of `string`
+
+**only applicable if `settings.numerator[].type` is equal to `'checklist'`**
 
 An array of strings to be used as labels for the checkboxes; the order of labels must match the order of their corresponding variables in `names`.
 
 ### settings.numerator[].positive
-`array` of `character`
+`array` of `string`
+
+**only applicable if `settings.numerator[].type` is equal to `'checklist'`**
 
 An array that determines how the checklist variables are recognized as positive; the array can contain a single value that all positive values must match exactly or two values (minimum and maximum) to determine a numerical range within which all positive values must fall.
 
@@ -111,14 +117,14 @@ An object containing settings for how to display the optional Selected Participa
 An array of strings matching the names of columns from the dataset that should be included in the Selected Participants table.
 
 ###settings.participantTable.n
-`numeric`
+`number`
 
 A number that determines how many records should be displayed in the Selected Participants table at a time.
 
 **default:** `10`
 
 ###settings.participantTable.start
-`boolean`
+`number`
 
 First record to show in the table.	
 
