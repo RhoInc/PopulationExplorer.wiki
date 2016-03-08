@@ -24,11 +24,11 @@ The code block below shows the call to the function that generated [this example
     	    "n":10,
         	"paginate":true
         }
-    }
+    };
     
-    d3.csv(dataPath,function(error,raw){
-        popExplore.init(dataElement,raw,settings);
-    })
+    d3.csv(dataPath, function(error,raw) {
+        popExplore.init(dataElement, raw, settings);
+    });
 );
 ```
 
